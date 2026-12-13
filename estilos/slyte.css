@@ -379,6 +379,42 @@ footer {
 }
 
 @media (max-width: 700px) {
+    .cabecalho section {
+        width: 100%;
+        max-width: none;
+        box-sizing: border-box;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        padding: 0.6rem 1rem;
+    }
+
+    .cabecalho .logo {
+        flex: 0 0 auto;
+        margin: 0;
+    }
+
+    .logo img {
+        width: 56px;
+    }
+
+    .nave {
+        flex: 1 1 180px;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 0.25rem 0.5rem;
+        gap: 2rem;
+    }
+
+    .cabecalho .nave a {
+        margin: 0;
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+
+    .cabecalho .nave a:hover {
+        font-size: 0.8rem;
+    }
+
     .sobre .row {
         flex-direction: column;
         align-items: stretch;
@@ -426,7 +462,6 @@ footer {
 
     .menu .box h3 {
         font-size: 0.75rem;
-        overflow-wrap: anywhere;
     }
 
 
@@ -440,7 +475,6 @@ footer {
 
     .menu .preco {
         font-size: 1.1rem;
-        overflow-wrap: anywhere;
     }
     .menu .box h3{
         font-size: 1.1rem;
@@ -455,7 +489,6 @@ footer {
         padding: 0.4rem 0.15rem;
         font-size: 1rem;
         line-height: 1.2;
-        overflow-wrap: anywhere;
     }
     .menu .titulo {
         font-size: clamp(1.25rem, 6vw, 2rem);
@@ -498,7 +531,6 @@ footer {
         min-width: 0;
         padding: 0.5rem 0.3rem;
         gap: 0.4rem;
-        overflow-wrap: anywhere;
     }
 
     .review .box img {
