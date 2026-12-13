@@ -115,8 +115,9 @@ section {
 }
 
 .content h3 {
+    text-align: left;
     font-size: clamp(2.5rem, 8vw, 6rem);
-    color: var(--cor--fundo);
+    color: var(--cor--destaque);
 }
 
 .content p {
@@ -388,28 +389,41 @@ footer {
     }
 
     .cabecalho section {
+        display: grid;
+        grid-template-areas: "logo nav";
+        grid-template-columns: auto minmax(0, 1fr);
         width: 100%;
         max-width: none;
         box-sizing: border-box;
-        flex-wrap: wrap;
+        align-items: center;
         gap: 0.5rem;
         padding: 0.6rem 1rem;
     }
 
     .cabecalho .logo {
-        flex: 0 0 auto;
+        grid-area: logo;
+        justify-self: start;
         margin: 0;
     }
 
-    .logo img {
-        width: 56px;
+    
+
+    .cabecalho .logo img {
+        width: 32px;
     }
 
     .nave {
-        flex: 1 1 180px;
+        grid-area: nav;
+        width: auto;
+        min-width: 0;
         align-items: center;
         justify-content: flex-end;
-        gap: 1rem;
+        gap: 0.25rem 0.5rem;
+    }
+
+    .cabecalho {
+        z-index: 1000;
+        background-color: rgba(238, 238, 238, 0.96);
     }
 
     .cabecalho .nave a {
@@ -612,7 +626,7 @@ footer {
     .home-container > #Contato {
         min-height: 100svh;
         margin-top: 0;
-        padding: 6rem 1rem 2rem;
+        padding: 7rem 1rem 2rem;
     }
 
     .content h3 {
